@@ -30,7 +30,7 @@ You'll need the following materials:
 
 Procedure
 ======
-## Extension Cable
+## Extension Cable Prep
 
 * Plug the extension cable into the SNES
 * Cut the other end of the cable, removing the connector
@@ -42,5 +42,36 @@ Procedure
 * Use a multimeter or continuity tester to test each pin on the controller, and write down the color of the wire that pin is connected to. You'll need to note "5V", "Ground", "Latch", "Clock", and "Data", according to the diagram below. Do not trust the color of the wires in the diagram below; your extension cable may use differently-colored wires
 
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+
+## Notes If You're Not Soldering
+
+I strongly recommend soldering and heat shrink tubing any time you have two wires that need connecting. If you are going to solder, you can skip this section.
+
+That said, if you are desperate and don't have access to a soldering iron, you can try the following:
+* Line up the two wires you are connecting as shown below (we do it this way to reduce tension on the wires if thy're tugged)
+* Twist the two copper wires together, and keep twisting them very tightly
+* Tape over the twisted copper with electrical tape, as tightly as you can
+* Keep spiraling the tape down the wire about 2 cm more
+
+The tightly twisted copper should have good conductivity, protected by the electrical tape. Nowhere near as good as solder, but I've used this successfully in a pinch.
+
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+
+
+## Extension Cable Soldering
+
+* Find three wires from your GPIO pin set whose colors best match the colors of the "Latch", "Clock", and "Data" wires in the extension cable.
+* Cut off one of the connectors on each wire, and strip 2cm from that end (twisting the fibers into a bundle). 
+
+
+
+
+
+* Find two wires from your GPIO pin set whose colors best match the colors of the "5V" and "Ground" wires in the extension cable. 
+* Cut off one of the connectors on each wire, and strip 2cm from that end (twisting the fibers into a bundle). 
+*  
+
+
+
 
 
