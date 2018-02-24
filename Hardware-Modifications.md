@@ -87,6 +87,26 @@ The tightly twisted copper should have good conductivity, protected by the elect
 * Find the "5V" wire from the SNES extension cable, strip 0.5 cm (and twist), then connect that to the "+5V" screw terminal on the UD-USB. Connect the "Ground" wire from the SNES extension cable to the "GND" screw terminal on the UD-USB.
   * In order to avoid damaging your expensive components/SNES, it is **extremely** important that these two wires are connected to the correct terminals.
 
+## Arduino GPIO Pins
+* Plug the UD-USB Decoder's GPIO pins into the following Arduino slots:
+  * STR = Digital 5
+  * SEL = Digital 6
+  * RGT = Digital 7
+  * LFT = Digital 11
+  * DWN = Digital 12
+  * UP = Digital 13
+  * P1 = Analog 0
+  * P2 = Analog 1
+  * P3 = Analog 2
+  * P4 = Analog 3
+  * K1 = Analog 4
+  * K2 = Analog 5
+* Plug the SNES extension cables' GPIO pins into the following Arduino slots:
+  * Clock = Digital 2
+  * Latch = Digital 3
+  * Data = Digital 4
+
+## Arduino Firmware
 
 
 
