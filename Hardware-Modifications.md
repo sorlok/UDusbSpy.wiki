@@ -8,6 +8,9 @@ I am not an electrical engineer; if you are also not one, then the steps listed 
 
 (Corollary: If you have suggestions for how to make this guide better/safer/easier, please let me know!) 
 
+## Feedback
+You can contact me [on Twitter](https://twitter.com/sorlok_reaves) if you have any questions, or suggestions. I'll try my best to help!
+
 Materials
 ======
 
@@ -72,6 +75,19 @@ The tightly twisted copper should have good conductivity, protected by the elect
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
 
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+
+## Undamned Screw Terminals
+
+* Take twelve wires from your GPIO set (color doesn't matter) and cut the GPIO pin off of one end.
+* Strip 0.5 cm and twist the copper strands of each wire into a bundle
+* Loosen the screws on the following terminals on the UD-USB Decoder: STR,SEL,RGT,LFT,DWN,UP,P1,P2,P3,P4,K1,K2
+* Stick a single wire (twisted copper side) into each of the terminals you unscrewed, and then re-screw the terminals. 
+  * There should be no visible copper after this; if the wire is too long, cut it and try again. 
+  * The screws will have to be very tight to hold the wires. If you know of a better way to do this, please let me know.)
+* Find the "5V" wire from the SNES extension cable, strip 0.5 cm (and twist), then connect that to the "+5V" screw terminal on the UD-USB. Connect the "Ground" wire from the SNES extension cable to the "GND" screw terminal on the UD-USB.
+  * In order to avoid damaging your expensive components/SNES, it is **extremely** important that these two wires are connected to the correct terminals.
+
+
 
 
 
