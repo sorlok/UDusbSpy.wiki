@@ -141,13 +141,17 @@ The tightly twisted copper should have good conductivity, protected by the elect
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
 
 
+Making It Permanent
+======
+If you're going to use this for long-term gaming, I'd highly recommend mounting it somehow. The two most important things to consider are:
+* Immobilizing the UD-USB and Arduino boards, so that you can easily plug and unplug the USB cables without jiggling the boards.
+* Immobilizing the wires connected to the screw terminals on the UD-USB. These wires are very likely to disconnect if they are not kept immobile, since the wires themselves put a lot of tension on the thin copper strands.
+  * I'm working on a version of this that uses the 15-pin UD-USB (the one without screw terminals). That should solve this problem.
 
+Note that the GPIO pins are not really a problem in general. 
 
+In my case, I just mounted the whole setup on wood with some wood+foam sticks compressing the wires. So far it's worked great.
+* If you have a 3D-printed case that works well and you'd like to share, please let me know and I'll add it to the guide!
 
-
-
-
-
-
-
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
 
