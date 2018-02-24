@@ -22,11 +22,25 @@ You'll need the following materials:
 * 1 SNES Extension Cable. ([Example](https://www.amazon.com/Extension-Cable-Super-Nintendo-SNES-Controller/dp/B005WMIR4C))
 * Soldering Iron and Heat Shrink Tubing
   * Alternative: Electrical Tape (but solder+tubing is MUCH better)
+* Multimeter or Continuity Tester
+  * If you don't have this, you can use the Arduino's GPIO pins to test continuity, but that's outside the scope of this article.
 * Wire strippers
 * Something to mount this on when you're done (see last section for ideas)
 
 
+Procedure
+======
+## Extension Cable
+
+* Plug the extension cable into the SNES
+* Cut the other end of the cable, removing the connector
+* Strip about 15 cm of the controller cable 
+  * Be **very** careful not to nick the smaller wires inside the cable
+* Strip about 2 cm from each of the five (or seven) smaller wires
+  * Be **very** careful not to cut any of the copper fibers
+* Twist each bundle of copper fibers on each of the stripped smaller wires
+* Use a multimeter or continuity tester to test each pin on the controller, and write down the color of the wire that pin is connected to. You'll need to note "5V", "Ground", "Latch", "Clock", and "Data", according to the diagram below. Do not trust the color of the wires in the diagram below; your extension cable may use differently-colored wires
+
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
 
 
-
-Test
