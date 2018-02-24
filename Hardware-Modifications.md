@@ -106,7 +106,45 @@ The tightly twisted copper should have good conductivity, protected by the elect
   * Latch = Digital 3
   * Data = Digital 4
 
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+
+
 ## Arduino Firmware
+
+* Download [UDusbSpy.ino](https://github.com/sorlok/UDusbSpy/raw/master/UDusbSpy.ino) and copy it into the Arduino IDE. 
+* Plug the USB cable into the Arduino, and plug the other end into your computer
+* Click the "Upload" button in the Arduino IDE.
+  * You may need to [install the USB drivers](https://stackoverflow.com/a/16173436) or [forcibly assign it to COM port 1](https://plugable.com/2011/07/04/how-to-change-the-com-port-for-a-usb-serial-adapter-on-windows-7).
+* Wait for the upload process to be complete.
+
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+
+
+## UD-USB and SNES
+
+* Plug the extension cable into your SNES controller port, and plug in a game pack you don't care about (just in case :)
+* Turn on the SNES. 
+* Plug the XBox One controller into the UD-USB Decoder. A green LED on the UD-USB should light up
+  * You might have to update the firmware of your UD-USB if a different colored light turns on. (TODO: explain how)
+* See if you can control the SNES game with your XBox One controller
+
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+
+
+## Nintendo Spy
+* Open NintendoSpy.exe, select "Super Nintendo" and "COM1", then start. 
+* You should be able to see your button presses on NintendoSpy as you press the XBox One controller.
+  * If the NintendoSpy viewer does not respond snappily to button presses, you might have a sampling issue. (TODO: I have a code fix I am working on for this.)
+* Now, fire up your stream and play for a few hours. Make sure nothing explodes!
+  * Maybe don't leave this plugged in all the time?
+
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+
+
+
+
+
+
 
 
 
