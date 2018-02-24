@@ -10,14 +10,23 @@ I am not an electrical engineer; if you are also not one, then the steps listed 
 
 Materials
 ======
-You'll need the following materials:
-* 1 [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3)
-* 1 [Undamned USB Decoder](https://paradisearcadeshop.com/726-undamned-usb-decoder)
-  * I used the UD/USB with the screw terminals. I am working on a separate guide for the 15-pin UD/USB that should be a little easier.
-* x
-* y 
-* z
 
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+
+You'll need the following materials:
+* 1 [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3) and a USB A-to-B cable (printer cable)
+* 1 [Undamned USB Decoder](https://paradisearcadeshop.com/726-undamned-usb-decoder)
+* 1 XBox-One controller, wired :) 
+  * I used the UD/USB with the screw terminals. I am working on a separate guide for the 15-pin UD/USB that should be a little easier.
+* 20 wires with male GPIO pins. ([Example](https://www.amazon.com/GenBasic-Solderless-Ribbon-Breadboard-Prototyping/dp/B01L5UJ36U/ref=pd_sbs_147_2?_encoding=UTF8&pd_rd_i=B01L5UJ36U&pd_rd_r=77V40HWRMA2FJ9V5Z5P7&pd_rd_w=bDl6I&pd_rd_wg=4WKwq&psc=1&refRID=77V40HWRMA2FJ9V5Z5P7))
+* 1 SNES Extension Cable. ([Example](https://www.amazon.com/Extension-Cable-Super-Nintendo-SNES-Controller/dp/B005WMIR4C))
+* Soldering Iron and Heat Shrink Tubing
+  * Alternative: Electrical Tape (but solder+tubing is MUCH better)
+* Wire strippers
+* Something to mount this on when you're done (see last section for ideas)
+
+
+
+
 
 Test
