@@ -61,15 +61,17 @@ The tightly twisted copper should have good conductivity, protected by the elect
 ## Extension Cable Soldering
 
 * Find three wires from your GPIO pin set whose colors best match the colors of the "Latch", "Clock", and "Data" wires in the extension cable.
-* Cut off one of the connectors on each wire, and strip 2cm from that end (twisting the fibers into a bundle). 
+* Cut off one of the connectors on each wire, and strip 2cm from that end (twisting the fibers into a bundle)
+* Run some heat-shrink tubing onto the GPIO wires (or controller wires), as far down the wire as it will go. We are storing this here, since we won't be able to put it on the wire after we solder them together. You should put at least 1 small tube on each single wire, and possibly some larger tubing on the bundle of 3 wires together.
+* Twist each pair of wires together as shown below, and then apply the solder. (There are lots of good online tutorials for this.) Be careful not to get the soldering iron anywhere near the heat-shrink tubing.
+* Once the solder cools, inspect each joint and ensure its quality. Make sure there are no jagged wires or solder pieces that might pierce the heat shrink tubing and induce a short.
+* Wiggle the heat shrink tubing over the solder joint and use a heat gun (or hair dryer in a pinch) to shrink it. Repeat as needed with the larger tubing. The final wire should look pretty sturdy, as shown in the image below.
 
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
 
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
 
-
-
-* Find two wires from your GPIO pin set whose colors best match the colors of the "5V" and "Ground" wires in the extension cable. 
-* Cut off one of the connectors on each wire, and strip 2cm from that end (twisting the fibers into a bundle). 
-*  
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
 
 
 
