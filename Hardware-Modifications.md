@@ -74,7 +74,7 @@ The tightly twisted copper should have good conductivity, protected by the elect
 
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/solder_wires.png)
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/shrink_tubes.png)
 
 ## Undamned Screw Terminals
 
