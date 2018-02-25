@@ -70,7 +70,7 @@ The tightly twisted copper should have good conductivity, protected by the elect
 * Once the solder cools, inspect each joint and ensure its quality. Make sure there are no jagged wires or solder pieces that might pierce the heat shrink tubing and induce a short.
 * Wiggle the heat shrink tubing over the solder joint and use a heat gun (or hair dryer in a pinch) to shrink it. Repeat as needed with the larger tubing. The final wire should look pretty sturdy, as shown in the image below.
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/solder_setup.png)
 
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
 
