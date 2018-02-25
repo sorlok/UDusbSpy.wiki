@@ -14,7 +14,7 @@ You can contact me [on Twitter](https://twitter.com/sorlok_reaves) if you have a
 Materials
 ======
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/all_items.png)
 
 You'll need the following materials:
 * 1 [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3) and a USB A-to-B cable (printer cable)
