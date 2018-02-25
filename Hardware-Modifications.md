@@ -35,8 +35,9 @@ Procedure
 ======
 ## Extension Cable Prep
 
-* Plug the extension cable into the SNES
+* Ensuring the SNES is off, plug the extension cable into the SNES
 * Cut the other end of the cable, removing the connector
+* Unplug the cable from the SNES
 * Strip about 15 cm of the controller cable 
   * Be **very** careful not to nick the smaller wires inside the cable
 * Strip about 2 cm from each of the five (or seven) smaller wires
