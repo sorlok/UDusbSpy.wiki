@@ -76,6 +76,8 @@ The tightly twisted copper should have good conductivity, protected by the elect
 
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/shrink_tubes.png)
 
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/shrink_tubes_2.png)
+
 ## Undamned Screw Terminals
 
 * Take twelve wires from your GPIO set (color doesn't matter) and cut the GPIO pin off of one end.
