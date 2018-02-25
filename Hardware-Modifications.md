@@ -132,7 +132,13 @@ Including all the other pieces, the final system should look like this:
 * Plug the extension cable into your SNES controller port, and plug in a game pack you don't care about (just in case :)
 * Turn on the SNES. 
 * Plug the XBox One controller into the UD-USB Decoder. A green LED on the UD-USB should light up
-  * You might have to update the firmware of your UD-USB if a different colored light turns on. (TODO: explain how)
+  * You might have to update the firmware of your UD-USB if a different colored light turns on:
+    * Turn off the SNES, and unplug the Arduino.
+    * Unplug the XBox One controller, and plug a USB A-to-A cable ([Example](https://www.amazon.com/StarTech-com-Beige-USB-2-0-Cable/dp/B0002MKBI2)) into the UD USB at one end, and your PC at the other end. 
+    * Strip another GPIO wire, and screw it into the "TST" signal. Pin the other end into the "GND" terminal near digital pin 15 on the Arduino
+    * Plug in the Arduino's USB cable and turn on the SNES. The UD-USB's LED should alternate flashing red and green.
+    * Download the [Undamned USB Decoder firmware](http://udgametech.blogspot.com/p/firmware.html), and run UD_HIDBootLoader.exe (you might have to rename UD_HIDBootLoader.txt to UD_HIDBootLoader.exe). 
+    * You should be able to use the Loader to flash the firmware now; make sure it's done before powering off the UD-USB decoder.
 * See if you can control the SNES game with your XBox One controller
 
 
