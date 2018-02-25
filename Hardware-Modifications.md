@@ -44,7 +44,7 @@ Procedure
 * Twist each bundle of copper fibers on each of the stripped smaller wires
 * Use a multimeter or continuity tester to test each pin on the controller, and write down the color of the wire that pin is connected to. You'll need to note "5V", "Ground", "Latch", "Clock", and "Data", according to the diagram below. Do not trust the color of the wires in the diagram below; your extension cable may use differently-colored wires
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/controller_wires.png)
 
 ## Notes If You're Not Soldering
 
