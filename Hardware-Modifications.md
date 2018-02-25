@@ -58,7 +58,7 @@ That said, if you are desperate and don't have access to a soldering iron, you c
 
 The tightly twisted copper should have good conductivity, protected by the electrical tape. Nowhere near as good as solder, but I've used this successfully in a pinch.
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/twist_wires.png)
 
 
 ## Extension Cable Soldering
