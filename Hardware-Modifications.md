@@ -110,7 +110,7 @@ The tightly twisted copper should have good conductivity, protected by the elect
   * Latch = Digital 3
   * Data = Digital 4
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/ard_wires.png)
 
 
 ## Arduino Firmware
