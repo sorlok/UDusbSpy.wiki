@@ -112,7 +112,7 @@ The tightly twisted copper should have good conductivity, protected by the elect
 
 Including all the other pieces, the final system should look like this:
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/all_wires.png)
 
 
 ## Arduino Firmware
