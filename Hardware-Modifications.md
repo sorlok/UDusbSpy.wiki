@@ -152,5 +152,5 @@ Note that the GPIO pins are not really a problem in general.
 In my case, I just mounted the whole setup on wood with some wood+foam sticks compressing the wires. So far it's worked great.
 * If you have a 3D-printed case that works well and you'd like to share, please let me know and I'll add it to the guide!
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/sample_mount.png)
 
