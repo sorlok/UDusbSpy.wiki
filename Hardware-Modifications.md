@@ -57,7 +57,7 @@ That said, if you are desperate and don't have access to a soldering iron, you c
 * Tape over the twisted copper with electrical tape, as tightly as you can
 * Keep spiraling the tape down the wire about 2 cm more
 
-The tightly twisted copper should have good conductivity, protected by the electrical tape. Nowhere near as good as solder, but I've used this successfully in a pinch.
+The tightly twisted copper should have good conductivity, protected by the electrical tape. Nowhere near as durable as solder, but I've used this successfully in a pinch.
 
 ![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/twist_wires.png)
 
