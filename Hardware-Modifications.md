@@ -121,7 +121,7 @@ The tightly twisted copper should have good conductivity, protected by the elect
   * You may need to [install the USB drivers](https://stackoverflow.com/a/16173436) or [forcibly assign it to COM port 1](https://plugable.com/2011/07/04/how-to-change-the-com-port-for-a-usb-serial-adapter-on-windows-7).
 * Wait for the upload process to be complete.
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
+![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/ard_ide.png)
 
 
 ## UD-USB and SNES
@@ -132,8 +132,6 @@ The tightly twisted copper should have good conductivity, protected by the elect
   * You might have to update the firmware of your UD-USB if a different colored light turns on. (TODO: explain how)
 * See if you can control the SNES game with your XBox One controller
 
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
-
 
 ## Nintendo Spy
 * Open NintendoSpy.exe, select "Super Nintendo" and "COM1", then start. 
@@ -141,9 +139,6 @@ The tightly twisted copper should have good conductivity, protected by the elect
   * If the NintendoSpy viewer does not respond snappily to button presses, you might have a sampling issue. (TODO: I have a code fix I am working on for this.)
 * Now, fire up your stream and play for a few hours. Make sure nothing explodes!
   * Maybe don't leave this plugged in all the time?
-
-![](https://github.com/sorlok/UDusbSpy/raw/master/tutorial_images/temp.png)
-
 
 Making It Permanent
 ======
