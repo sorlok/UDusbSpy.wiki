@@ -145,7 +145,9 @@ Including all the other pieces, the final system should look like this:
 ## Nintendo Spy
 * Open NintendoSpy.exe, select "Super Nintendo" and "COM1", then start. 
 * You should be able to see your button presses on NintendoSpy as you press the XBox One controller.
-  * If the NintendoSpy viewer does not respond snappily to button presses, you might have a sampling issue. (TODO: I have a code fix I am working on for this.)
+  * If the NintendoSpy viewer does not respond snappily to button presses, you might have a sampling issue.
+    * You can try a more up-to-date version of Nintendo Spy (anything after 1.10.1 should work). I've created a [sample build here](https://github.com/sorlok/NintendoSpy/releases/tag/m1.10.1).
+    * If it's still not working, I have an [experimental build](https://github.com/sorlok/NintendoSpy/releases/tag/v1.10.1) of Nintendo Spy that uses threaded callbacks and also tries to limit pressure on the main GUI thread.
 * Now, fire up your stream and play for a few hours. Make sure nothing explodes!
   * Maybe don't leave this plugged in all the time?
 
